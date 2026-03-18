@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "admin_accounts",
+  "info": {
+    "singularName": "admin-account",
+    "pluralName": "admin-accounts",
+    "displayName": "AdminAccount"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "role": {
+      "type": "enumeration",
+      "enum": [
+        "SUPER_ADMIN",
+        "ADMIN"
+      ]
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    },
+    "password": {
+      "type": "string"
+    }
+  }
+}

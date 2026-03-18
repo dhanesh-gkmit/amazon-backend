@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "transporters",
+  "info": {
+    "singularName": "transporter",
+    "pluralName": "transporters",
+    "displayName": "Transporter"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "companyName": {
+      "type": "string"
+    },
+    "contactPerson": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "isSuspended": {
+      "type": "boolean"
+    },
+    "suspendedReason": {
+      "type": "text"
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}
